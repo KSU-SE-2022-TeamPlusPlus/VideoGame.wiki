@@ -23,3 +23,11 @@ can stop that darn "Smartest Person in the Room" antipattern
 before it happens!
 
 That's all! Thanks for playing!
+
+# Almost Forgot
+
+Once you're done, jump back to the `main` branch to do this all over again for the next feature!
+
+```bash
+git checkout main
+```
